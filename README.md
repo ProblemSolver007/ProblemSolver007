@@ -1,6 +1,6 @@
 ### 👋 Salut! / Hi!
 
-I'm working on **[Studio Master](https://github.com/ProblemSolver007/Studio-master)**, an audio editor for radio shows and spoken word. Edit one file or many tracks, clean up speech right on your own computer, and let it update itself. For Linux and Windows.
+I'm working on **[Studio Master](https://github.com/ProblemSolver007/Studio-master)**, an audio editor. Edit one file or many tracks, clean up speech right on your own computer. For Linux and Windows.
 
 <a href="https://github.com/ProblemSolver007/Studio-master"><img src="https://raw.githubusercontent.com/ProblemSolver007/Studio-master/main/docs/img/banner-en.jpg" alt="Studio Master: audio editor for radio shows and spoken word" width="100%"></a>
 
